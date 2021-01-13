@@ -11,5 +11,3 @@
 * create `.env` file in the root of `horondi-admin` folder and paste in it the whole content from `.env.example` file.
 ## Step 4: Run project
 * `npm start` (run in terminal to run our project)**
-***
-**_make sure your database is up and running_
