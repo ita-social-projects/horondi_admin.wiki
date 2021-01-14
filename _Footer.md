@@ -1,1 +1,2 @@
-**-_make sure your database is up and running_
+**-make sure your back-end and database is up and running
+
